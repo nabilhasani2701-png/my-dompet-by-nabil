@@ -1,0 +1,215 @@
+{
+  "versi": 2,
+  "profil": {
+    "nama": ""
+  },
+  "akun": [
+    {
+      "id": "9a4e54b93b",
+      "nama": "Dompet Tunai",
+      "tipe": "tunai",
+      "saldo_awal": 0,
+      "limit": 0
+    }
+  ],
+  "kategori": {
+    "keluar": [
+      {
+        "nama": "Makan & Minum",
+        "emoji": "🍜",
+        "warna": "#F59E0B",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Belanja Bulanan",
+        "emoji": "🛒",
+        "warna": "#3B82F6",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Transportasi",
+        "emoji": "🚗",
+        "warna": "#10B981",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Sewa / KPR & Rumah",
+        "emoji": "🏠",
+        "warna": "#EC4899",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Listrik, Air & Internet",
+        "emoji": "💡",
+        "warna": "#8B5CF6",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Pulsa & Data",
+        "emoji": "📱",
+        "warna": "#06B6D4",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Cicilan & Hutang",
+        "emoji": "💳",
+        "warna": "#EF4444",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Kesehatan",
+        "emoji": "🏥",
+        "warna": "#84CC16",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Pendidikan & Kursus",
+        "emoji": "🎓",
+        "warna": "#F97316",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Asuransi",
+        "emoji": "🛡️",
+        "warna": "#14B8A6",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Zakat & Sedekah",
+        "emoji": "🤲",
+        "warna": "#6366F1",
+        "kelompok": "kebutuhan"
+      },
+      {
+        "nama": "Pakaian & Perawatan",
+        "emoji": "👕",
+        "warna": "#D946EF",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Hiburan & Hobi",
+        "emoji": "🎮",
+        "warna": "#F59E0B",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Nongkrong & Jajan",
+        "emoji": "☕",
+        "warna": "#3B82F6",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Langganan Digital",
+        "emoji": "📺",
+        "warna": "#10B981",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Hadiah & Donasi",
+        "emoji": "🎁",
+        "warna": "#EC4899",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Liburan",
+        "emoji": "✈️",
+        "warna": "#8B5CF6",
+        "kelompok": "keinginan"
+      },
+      {
+        "nama": "Tabungan & Investasi",
+        "emoji": "💰",
+        "warna": "#06B6D4",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Lain-lain",
+        "emoji": "🧾",
+        "warna": "#EF4444",
+        "kelompok": "keinginan"
+      }
+    ],
+    "masuk": [
+      {
+        "nama": "Gaji",
+        "emoji": "💼",
+        "warna": "#F59E0B",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Freelance & Usaha",
+        "emoji": "🧑‍💻",
+        "warna": "#3B82F6",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Bonus & THR",
+        "emoji": "🎉",
+        "warna": "#10B981",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Hasil Investasi",
+        "emoji": "📈",
+        "warna": "#EC4899",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Hadiah",
+        "emoji": "🎀",
+        "warna": "#8B5CF6",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Pelunasan Piutang",
+        "emoji": "💸",
+        "warna": "#06B6D4",
+        "kelompok": "tabungan"
+      },
+      {
+        "nama": "Lain-lain",
+        "emoji": "➕",
+        "warna": "#EF4444",
+        "kelompok": "tabungan"
+      }
+    ]
+  },
+  "transaksi": [
+    {
+      "id": "2005e74b51",
+      "dibuat": "2026-12-21T11:44:32.369372",
+      "jenis": "masuk",
+      "tanggal": "2026-12-21",
+      "jumlah": 600000,
+      "akun": "9a4e54b93b",
+      "tujuan": null,
+      "kategori": "Gaji",
+      "catatan": "testing"
+    },
+    {
+      "id": "43464786e4",
+      "dibuat": "2026-12-21T11:48:03.139161",
+      "jenis": "keluar",
+      "tanggal": "2026-12-21",
+      "jumlah": 20000,
+      "akun": "9a4e54b93b",
+      "tujuan": null,
+      "kategori": "Makan & Minum",
+      "catatan": "warmindo"
+    }
+  ],
+  "anggaran": {},
+  "target": [],
+  "utang": [],
+  "investasi": [],
+  "berulang": [],
+  "badge": [
+    "pertama",
+    "hemat"
+  ],
+  "pengaturan": {
+    "gelap": false,
+    "pin": "",
+    "sembunyi": false
+  }
+}
